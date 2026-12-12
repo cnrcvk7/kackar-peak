@@ -1,0 +1,10 @@
+[
+  {"id":"6af39425e72b8186fb10584e","title":"Morning run","description":"","date":"2026-11-12","time":"07:45","location":"Chaynik Tea","level":"easy","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null},
+  {"id":"6aecd6cbd43ea091d7b889aa","title":"Trail run","description":"","date":"2026-11-07","time":"09:00","location":"Chaynik Tea","level":"moderate","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null},
+  {"id":"6ae45c79f19006626307e1ae","title":"Trail run","description":"","date":"2026-10-31","time":"08:00","location":"Chaynik Tea","level":"moderate","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null},
+  {"id":"6ae192d0f1ed73ad72c61bc8","title":"Cumhuriyet Koşusu","description":"29 Ekim Cumhuriyet Bayramı özel koşusu 🇹🇷","date":"2026-10-29","time":"10:00","location":"Chaynik Tea","level":"easy","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null},
+  {"id":"6ad9c22ef5be26f54eecf960","title":"Cumartesi Sabah Koşusu","description":"07:30'da @chayniktea'de buluşuyoruz. Toplanıp Pazar Ortayol Meleskur Köyü'ne gidip koşuyoruz!","date":"2026-10-24","time":"07:30","location":"Chaynik Tea","level":"moderate","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null},
+  {"id":"6ad1c9788ce200d0205f3250","title":"Cumartesi Sabah Trail Run","description":"Doğada birlikte trail koşusu. Tüm seviyeler davetli.","date":"2026-10-17","time":"08:00","location":"Şana Yaşam Köyü","level":"moderate","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null},
+  {"id":"6ac64b5be698e08c28053176","title":"Morning Run","description":"","date":"2026-10-11","time":"07:45","location":"Chaynik Tea","level":"easy","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null},
+  {"id":"6ac64b5a36ab520d050458d1","title":"Trail Run","description":"","date":"2026-10-08","time":"09:00","location":"Zua Coffee","level":"easy","activity_type":"run","coffee_type":null,"is_free":true,"price":0,"image":null}
+]

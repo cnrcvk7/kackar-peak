@@ -37,7 +37,7 @@ export default function SignatureExperience() {
           {tags.map((tag) => (
             <span
               key={tag}
-              className="font-mono text-sm text-glacier/80 px-4 py-2 rounded-full border border-glacier/20 bg-peak/40 backdrop-blur-sm"
+              className="font-mono text-sm text-glacier/80 px-4 py-2 rounded-full border border-glacier/20 bg-peak/40 md:backdrop-blur-sm"
             >
               {tag}
             </span>

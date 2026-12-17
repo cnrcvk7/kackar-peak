@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef, useCallback } from "react";
 import { Menu, X, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -17,26 +17,39 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [progress, setProgress] = useState(0);
+  const rafId = useRef(0);
+
+  const onScroll = useCallback(() => {
+    if (rafId.current) return;
+    rafId.current = requestAnimationFrame(() => {
+      rafId.current = 0;
+      const scrollTop = window.scrollY;
+      setScrolled((prev) => {
+        const next = scrollTop > 50;
+        return prev === next ? prev : next;
+      });
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const next = docHeight > 0 ? Math.round(scrollTop / docHeight * 100) : 0;
+      setProgress((prev) => (prev === next ? prev : next));
+    });
+  }, []);
 
   useEffect(() => {
-    const onScroll = () => {
-      const scrollTop = window.scrollY;
-      setScrolled(scrollTop > 50);
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(docHeight > 0 ? scrollTop / docHeight * 100 : 0);
-    };
-    window.addEventListener("scroll", onScroll);
+    window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (rafId.current) cancelAnimationFrame(rafId.current);
+    };
+  }, [onScroll]);
 
   const linkClass = `text-base font-medium tracking-wide transition-colors text-glacier/80 hover:text-alpine`;
 
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-peak/95 backdrop-blur-md shadow-lg shadow-peak/20" : "bg-transparent"}`
+        className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-300 ${
+        scrolled ? "bg-peak/95 md:backdrop-blur-md shadow-lg shadow-peak/20" : "bg-transparent"}`
         }>
         
         <div className="max-w-7xl mx-auto px-6 lg:px-8">

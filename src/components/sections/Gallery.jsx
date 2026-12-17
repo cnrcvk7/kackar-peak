@@ -59,6 +59,7 @@ function GalleryItem({ src, alt, span, onClick }) {
         src={src}
         alt={alt}
         fittingType="fill"
+        decoding="async"
         className="w-full h-full min-h-[200px] group-hover:scale-105 transition-transform duration-500"
       />
       <div className="absolute inset-0 bg-peak/0 group-hover:bg-peak/20 transition-colors duration-300" />

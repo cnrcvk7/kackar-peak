@@ -54,12 +54,12 @@ export default function Hero() {
               Topluluğa Katıl
             </Button>
           </a>
-          <a href="/trail-run">
+          <a href="#events">
             <Button
               variant="outline"
               className="border-glacier/30 text-glacier hover:bg-glacier/10 hover:text-glacier font-heading font-medium px-8 h-14 text-base"
             >
-              Trail Run'a Başvur
+              Etkinlikleri Gör
             </Button>
           </a>
         </div>

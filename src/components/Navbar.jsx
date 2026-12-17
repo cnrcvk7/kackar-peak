@@ -9,7 +9,8 @@ const navLinks = [
 { label: "Hakkımızda", href: "#about" },
 { label: "Aktiviteler", href: "#activities" },
 { label: "Galeri", href: "#gallery" },
-{ label: "SSS", href: "#faq" }];
+{ label: "SSS", href: "#faq" },
+{ label: "Trail Run", href: "/trail-run" }];
 
 
 export default function Navbar() {

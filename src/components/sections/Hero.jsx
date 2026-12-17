@@ -7,7 +7,7 @@ import TopoBg from "@/components/TopoBg";
 const HERO_IMG = "/images/arkaplan.jpeg";
 export default function Hero() {
   return (
-    <section id="top" className="relative h-screen min-h-[600px] w-full overflow-hidden">
+    <section id="top" className="relative min-h-[100svh] w-full overflow-hidden">
       <div className="absolute inset-0">
         <Image
           src={HERO_IMG}
@@ -20,7 +20,7 @@ export default function Hero() {
         <TopoBg className="text-alpine opacity-20" />
       </div>
 
-      <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-6 pt-72">
+      <div className="relative z-10 flex flex-col items-center justify-center min-h-[100svh] text-center px-6 pt-28 pb-32 md:pt-32 md:pb-36">
         <span
           className="font-mono text-alpine text-xs md:text-sm tracking-[0.3em] uppercase mb-6 animate-fade-up"
           style={{ animationDelay: "0.1s" }}
@@ -42,7 +42,7 @@ export default function Hero() {
           Sadece bir koşu değil, doğayla buluşan bir hareketin parçası ol. Sınır yok, seviye yok, sadece biz varız.
         </p>
         <div
-          className="flex flex-col sm:flex-row gap-4 animate-fade-up"
+          className="animate-fade-up"
           style={{ animationDelay: "0.4s" }}
         >
           <a
@@ -52,14 +52,6 @@ export default function Hero() {
           >
             <Button className="bg-alpine hover:bg-alpine/90 text-glacier font-heading font-medium px-8 h-14 text-base">
               Topluluğa Katıl
-            </Button>
-          </a>
-          <a href="#events">
-            <Button
-              variant="outline"
-              className="border-glacier/30 text-glacier hover:bg-glacier/10 hover:text-glacier font-heading font-medium px-8 h-14 text-base"
-            >
-              Etkinlikleri Gör
             </Button>
           </a>
         </div>

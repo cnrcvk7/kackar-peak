@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button";
 const LOGO_IMG = "/images/logo.png";
 
 const navLinks = [
-{ label: "Etkinlikler", href: "#events" },
 { label: "Hakkımızda", href: "#about" },
 { label: "Aktiviteler", href: "#activities" },
 { label: "Galeri", href: "#gallery" },
